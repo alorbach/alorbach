@@ -1,7 +1,7 @@
 ### Hi, I'm Andre 👋
 
 Developer at [Adiscon](https://www.adiscon.com) in Germany, working on [rsyslog](https://github.com/rsyslog/rsyslog) and log processing tools.
-In my own projects I build **local-first AI tools**, **ESP32 libraries** and small **Windows utilities** that run on your own machine, use the subscriptions you already have, and keep your data at home.
+In my own projects I build **local-first AI tools**, the **AmbiBack** ambient TV backlighting system, **ESP32 libraries** and small **Windows utilities** that run on your own machine, use the subscriptions you already have, and keep your data at home.
 
 ---
 
@@ -15,6 +15,20 @@ In my own projects I build **local-first AI tools**, **ESP32 libraries** and sma
 | [**ProductCanvas AI**](https://github.com/alorbach/ProductCanvas-AI) | Product and marketing images from layout templates and reference photos, via your Codex CLI login. |
 | [**AI Video Fact-Check**](https://github.com/alorbach/AI-Video-Fact-Check) | Chrome extension for plain-language fact checks of videos on YouTube, TikTok, X, Facebook and Instagram. |
 | [**AI Subscription Gateway**](https://github.com/alorbach/alorbach-ai-subscription-gateway) | WordPress plugin for credit-based AI billing with WooCommerce Subscriptions and Stripe. |
+
+### 💡 AmbiBack: open-source ambient TV backlighting
+
+DIY ambient backlighting for TVs and monitors, from the LED controller board to the apps. More at [ambiback.de](https://www.ambiback.de/) and [github.com/ambiback](https://github.com/ambiback).
+
+| Project | What it does |
+|---|---|
+| [**Firmware**](https://github.com/ambiback/ambiback-firmware) | ESP32 firmware: camera, network, Philips Hue and LED strips. |
+| [**PC client**](https://github.com/ambiback/ambiback-pc) | Windows client that sends screen colors to AmbiBack, Philips Hue, WLED, Govee, LIFX, Nanoleaf, OpenRGB and DreamScreen. |
+| [**Manager**](https://github.com/ambiback/ambiback-manager) | Android app for setting up and controlling AmbiBack devices. |
+| [**Web UI**](https://github.com/ambiback/ambiback-ui) | React web interface for AmbiBack devices. |
+| [**Web Flasher**](https://github.com/ambiback/ambiback-web-flasher) | Flash, monitor and debug AmbiBack ESP32 devices over USB, right in the browser. |
+| [**Flasher**](https://github.com/ambiback/ambiback-flasher) | Windows tool to build, flash and upload AmbiBack firmware. |
+| [**Hardware**](https://github.com/ambiback/ambiback-hardware) | KiCad and Gerber files for the LED controller PCB. |
 
 ### 🔌 ESP32 & embedded
 
